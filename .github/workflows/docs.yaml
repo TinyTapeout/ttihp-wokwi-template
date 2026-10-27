@@ -16,4 +16,4 @@ jobs:
           submodules: recursive
 
       - name: Build docs
-        uses: TinyTapeout/tt-gds-action/docs@ttihp26b
+        uses: TinyTapeout/tt-gds-action/docs@ttihp27a
